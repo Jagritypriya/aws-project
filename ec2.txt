@@ -1,0 +1,4 @@
+This is ec2 instance
+instance Id
+instance Name
+
