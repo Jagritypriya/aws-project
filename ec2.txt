@@ -3,3 +3,5 @@ instance Id
 instance Name
 vpc address 192.168.10.0/24
 subnet id:id-67ags8288 #192.168.10.0/24
+internetgateway : prod-igw
+Route Table address: 0.0.0.0/0
